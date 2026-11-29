@@ -614,7 +614,7 @@ export function speakKorean(text: string, options?: { rate?: number; pitch?: num
 |------|------|
 | `/books` | 5권 카드(학습 4 + 여행 1) + 무료 PDF 배너 (사이드바 📚 Books) |
 | `/books/<id>` | 책별 상세: 줄거리·대상·목차·등장인물·발췌·책 속 이미지 갤러리(탭하면 크게). 내용은 `src/lib/book-details.ts`, 이미지는 `public/books/<id>/`(원본: marketing-kit/03_images, Korea University/20-images, K-pop/90-kdp/aplus) |
-| 챕터 (`/learn/chNN`) | Kohami(햄스터 선생님) 안내: 상단 장면 배너, 본문 뒤 Kohami's Tip, 퀴즈 버튼 아래 A note from Kohami. 문구는 책 원문(`src/lib/kohami.ts`), 이미지 `public/kohami/chNN.jpg`. 학습 페이지 전체 안내자는 Kohami 한 명(다른 책 캐릭터는 관련 페이지에서만). |
+| 챕터 (`/learn/chNN`) | 『Shy Girl, Center Stage』 장면: 상단 장면 배너(`StoryBanner`), 본문 뒤 From the story 대화 카드(`StoryDialogue`: 캐릭터 대사 한국어+영어, Notice 학습 포인트, 책 상세 링크). 대사는 책 원문(`K-pop/10-manuscripts`) 그대로, 데이터 `src/lib/story-scenes.ts`, 이미지 `public/story/chNN.jpg`(K-pop/20-images). Kohami는 학습 페이지에서 제거됨(2026-11-29). |
 | 랜딩 | 커리큘럼 아래 "The books behind the course" 섹션, 상단 nav·푸터 링크 |
 | 챕터 읽기 하단 | 해당 챕터를 다루는 권 추천 (ch01–08·14 → Vol.1, 나머지 → Vol.2) |
 | Home | 무료 PDF 배너 + Books 바로가기 |

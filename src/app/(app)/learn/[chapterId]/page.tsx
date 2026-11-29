@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ReaderControls } from "@/components/reader/ReaderControls";
 import { CHAPTER_CONTENT } from "@/lib/chapter-content";
 import { ChapterBookCTA } from "@/components/books/ChapterBookCTA";
-import { KohamiBanner, KohamiNote, KohamiTip } from "@/components/reader/Kohami";
+import { StoryBanner, StoryDialogue } from "@/components/reader/StoryScene";
 import { chapterSummary, pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/concerts/site";
@@ -136,11 +136,11 @@ export default function ChapterPage({ params }: Props) {
 
       {/* ── Main content ── */}
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-        <KohamiBanner chapterId={chapterId} />
+        <StoryBanner chapterId={chapterId} />
         <div className="bg-white rounded-2xl border border-[#EAE4F7] p-6 sm:p-10 shadow-sm">
           <ReaderControls content={chapter.content} chapterId={chapterId} />
         </div>
-        <KohamiTip chapterId={chapterId} />
+        <StoryDialogue chapterId={chapterId} />
 
         {/* ── Quick actions ── */}
         <div className="mt-6 grid grid-cols-2 gap-3">
@@ -161,8 +161,6 @@ export default function ChapterPage({ params }: Props) {
             <span className="text-xs text-[#9E98B8]">Test yourself</span>
           </Link>
         </div>
-
-        <KohamiNote chapterId={chapterId} />
 
         {/* ── The book this chapter comes from ── */}
         <div className="mt-6">
