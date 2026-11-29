@@ -2461,38 +2461,52 @@
     "artistId": "ateez",
     "tour": "ZERO TO ALL World Tour",
     "date": "2027-02-02",
+    "time": "18:30",
     "venueId": "yoyogi-national-gymnasium",
     "status": "announced",
     "ticketLinks": [],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://ateez-official.jp/contents/1123026",
+        "fetchedAt": "2026-11-29"
+      },
       {
         "source": "news",
         "url": "https://global.topstarnews.net/en/articleView.html?idxno=16271079",
         "fetchedAt": "2026-11-09"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-11-09",
-    "lastSeenAt": "2026-11-09"
+    "verification": "verified",
+    "idRequired": true,
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   },
   {
     "id": "ateez-yoyogi-national-gymnasium-2027-02-03",
     "artistId": "ateez",
     "tour": "ZERO TO ALL World Tour",
     "date": "2027-02-03",
+    "time": "18:30",
     "venueId": "yoyogi-national-gymnasium",
     "status": "announced",
     "ticketLinks": [],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://ateez-official.jp/contents/1123026",
+        "fetchedAt": "2026-11-29"
+      },
       {
         "source": "news",
         "url": "https://global.topstarnews.net/en/articleView.html?idxno=16271079",
         "fetchedAt": "2026-11-09"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-11-09",
-    "lastSeenAt": "2026-11-09"
+    "verification": "verified",
+    "idRequired": true,
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   },
   {
     "id": "enhypen-paypay-dome-2027-02-06",
@@ -2578,19 +2592,26 @@
     "artistId": "ateez",
     "tour": "ZERO TO ALL World Tour",
     "date": "2027-02-13",
+    "time": "17:30",
     "venueId": "glion-arena-kobe",
     "status": "announced",
     "ticketLinks": [],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://ateez-official.jp/contents/1123026",
+        "fetchedAt": "2026-11-29"
+      },
       {
         "source": "news",
         "url": "https://global.topstarnews.net/en/articleView.html?idxno=16271079",
         "fetchedAt": "2026-11-09"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-11-09",
-    "lastSeenAt": "2026-11-09"
+    "verification": "verified",
+    "idRequired": true,
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   },
   {
     "id": "bts-marvel-stadium-2027-02-13",
@@ -2616,19 +2637,26 @@
     "artistId": "ateez",
     "tour": "ZERO TO ALL World Tour",
     "date": "2027-02-14",
+    "time": "15:30",
     "venueId": "glion-arena-kobe",
     "status": "announced",
     "ticketLinks": [],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://ateez-official.jp/contents/1123026",
+        "fetchedAt": "2026-11-29"
+      },
       {
         "source": "news",
         "url": "https://global.topstarnews.net/en/articleView.html?idxno=16271079",
         "fetchedAt": "2026-11-09"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-11-09",
-    "lastSeenAt": "2026-11-09"
+    "verification": "verified",
+    "idRequired": true,
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   },
   {
     "id": "enhypen-kyocera-dome-2027-02-19",
@@ -2807,19 +2835,31 @@
     "artistId": "enhypen",
     "tour": "BLOOD SAGA World Tour",
     "date": "2027-03-02",
+    "time": "19:30",
     "venueId": "ziggo-dome",
     "status": "announced",
-    "ticketLinks": [],
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.nl/event/enhypen-blood-saga-tickets/1787306660",
+        "kind": "primary"
+      }
+    ],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.nl/event/enhypen-blood-saga-tickets/1787306660",
+        "fetchedAt": "2026-11-29"
+      },
       {
         "source": "news",
         "url": "https://www.nme.com/news/music/enhypen-announce-details-of-blood-saga-world-tour-for-2026-and-2027-3940808",
         "fetchedAt": "2026-10-24"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-10-24",
-    "lastSeenAt": "2026-10-24"
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   },
   {
     "id": "bts-kai-tak-stadium-2027-03-04",
@@ -2865,6 +2905,26 @@
     "verification": "verified",
     "updatedAt": "2026-11-22",
     "lastSeenAt": "2026-11-22"
+  },
+  {
+    "id": "aespa-tokyo-dome-2027-03-06",
+    "artistId": "aespa",
+    "tour": "SYNK : COMPLæXITY Live Tour",
+    "date": "2027-03-06",
+    "time": "18:30",
+    "venueId": "tokyo-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://aespa-official.jp/news/dometour2027-fc/",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   },
   {
     "id": "bts-kai-tak-stadium-2027-03-06",
@@ -2927,6 +2987,26 @@
     "lastSeenAt": "2026-10-21"
   },
   {
+    "id": "aespa-tokyo-dome-2027-03-07",
+    "artistId": "aespa",
+    "tour": "SYNK : COMPLæXITY Live Tour",
+    "date": "2027-03-07",
+    "time": "16:00",
+    "venueId": "tokyo-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://aespa-official.jp/news/dometour2027-fc/",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
     "id": "bts-kai-tak-stadium-2027-03-07",
     "artistId": "bts",
     "tour": "ARIRANG World Tour",
@@ -2967,18 +3047,56 @@
     "lastSeenAt": "2026-10-21"
   },
   {
+    "id": "enhypen-the-o2-2027-03-08",
+    "artistId": "enhypen",
+    "tour": "BLOOD SAGA World Tour",
+    "date": "2027-03-08",
+    "time": "17:30",
+    "venueId": "the-o2",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.co.uk/enhypen-world-tour-blood-saga-london-08-03-2027/event/35006494D70C3E94",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.co.uk/enhypen-world-tour-blood-saga-london-08-03-2027/event/35006494D70C3E94",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
     "id": "enhypen-the-o2-2027-03-09",
     "artistId": "enhypen",
     "tour": "BLOOD SAGA World Tour",
     "date": "2027-03-09",
+    "time": "17:30",
     "venueId": "the-o2",
     "status": "announced",
-    "ticketLinks": [],
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.co.uk/enhypen-world-tour-blood-saga-london-09-03-2027/event/3500648EC0393C4F",
+        "kind": "primary"
+      }
+    ],
     "sourceRefs": [
       {
         "source": "official",
         "url": "https://aegeurope.com/press-centre/enhypen-world-tour-blood-saga-is-headed-to-the-o2/",
         "fetchedAt": "2026-11-09"
+      },
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.co.uk/enhypen-world-tour-blood-saga-london-09-03-2027/event/3500648EC0393C4F",
+        "fetchedAt": "2026-11-29"
       },
       {
         "source": "news",
@@ -2987,8 +3105,8 @@
       }
     ],
     "verification": "verified",
-    "updatedAt": "2026-11-09",
-    "lastSeenAt": "2026-11-09"
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   },
   {
     "id": "bts-philippine-sports-stadium-2027-03-13",
@@ -3066,6 +3184,210 @@
     "verification": "verified",
     "updatedAt": "2026-10-21",
     "lastSeenAt": "2026-10-21"
+  },
+  {
+    "id": "ateez-the-o2-2027-03-31",
+    "artistId": "ateez",
+    "tour": "ZERO TO ALL World Tour",
+    "date": "2027-03-31",
+    "time": "18:30",
+    "venueId": "the-o2",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.co.uk/2027-ateez-world-tour-zero-to-london-31-03-2027/event/3500657AA6B0724D",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.co.uk/2027-ateez-world-tour-zero-to-london-31-03-2027/event/3500657AA6B0724D",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "aespa-kyocera-dome-2027-04-03",
+    "artistId": "aespa",
+    "tour": "SYNK : COMPLæXITY Live Tour",
+    "date": "2027-04-03",
+    "time": "18:30",
+    "venueId": "kyocera-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://aespa-official.jp/news/dometour2027-fc/",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "aespa-kyocera-dome-2027-04-04",
+    "artistId": "aespa",
+    "tour": "SYNK : COMPLæXITY Live Tour",
+    "date": "2027-04-04",
+    "time": "16:00",
+    "venueId": "kyocera-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://aespa-official.jp/news/dometour2027-fc/",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "ateez-ldlc-arena-2027-04-04",
+    "artistId": "ateez",
+    "tour": "ZERO TO ALL World Tour",
+    "date": "2027-04-04",
+    "time": "19:00",
+    "venueId": "ldlc-arena",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "LDLC Arena",
+        "url": "https://www.ldlcarena.com/en/evenement/ateez-lyon-april-2027/",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ldlcarena.com/en/evenement/ateez-lyon-april-2027/",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "ateez-uber-arena-2027-04-07",
+    "artistId": "ateez",
+    "tour": "ZERO TO ALL World Tour",
+    "date": "2027-04-07",
+    "time": "19:30",
+    "venueId": "uber-arena",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.uber-arena.de/events/detail/ateez-2027/2027-04-07-1930",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "ateez-tauron-arena-krakow-2027-04-10",
+    "artistId": "ateez",
+    "tour": "ZERO TO ALL World Tour",
+    "date": "2027-04-10",
+    "time": "20:00",
+    "venueId": "tauron-arena-krakow",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.tauronarenakrakow.pl/event/ateez-2027/",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "ateez-ziggo-dome-2027-04-12",
+    "artistId": "ateez",
+    "tour": "ZERO TO ALL World Tour",
+    "date": "2027-04-12",
+    "time": "19:30",
+    "venueId": "ziggo-dome",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.nl/event/2027-ateez-world-tour-zero-to-all-tickets/740146934",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.nl/event/2027-ateez-world-tour-zero-to-all-tickets/740146934",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "ateez-lanxess-arena-2027-04-15",
+    "artistId": "ateez",
+    "tour": "ZERO TO ALL World Tour",
+    "date": "2027-04-15",
+    "time": "20:00",
+    "venueId": "lanxess-arena",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.lanxess-arena.de/events-tickets/eventkalender",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "ateez-afas-dome-2027-04-17",
+    "artistId": "ateez",
+    "tour": "ZERO TO ALL World Tour",
+    "date": "2027-04-17",
+    "time": "20:00",
+    "venueId": "afas-dome",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.be/event/ateez-tickets/1165921075",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.nl/artist/ateez-tickets/1008362?language=en-us",
+        "fetchedAt": "2026-11-29"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   },
   {
     "id": "stray-kids-nissan-stadium-2027-04-24",

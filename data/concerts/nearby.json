@@ -8119,6 +8119,417 @@
       "radius": 1000,
       "food": [],
       "hotels": []
+    },
+    "lanxess-arena": {
+      "fetchedAt": "2026-11-29",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/2272436590",
+          "name": "Henkelmännchen",
+          "kind": "restaurant",
+          "cuisine": "regional",
+          "lat": 50.938656,
+          "lng": 6.981506,
+          "distance": 98
+        },
+        {
+          "osm": "way/495689936",
+          "name": "PanAmore",
+          "kind": "fast_food",
+          "cuisine": "sandwich",
+          "lat": 50.93662,
+          "lng": 6.985689,
+          "distance": 287
+        },
+        {
+          "osm": "node/4376459058",
+          "name": "Bon Frites",
+          "kind": "fast_food",
+          "cuisine": "pommes",
+          "lat": 50.938573,
+          "lng": 6.978672,
+          "distance": 295
+        },
+        {
+          "osm": "node/659593974",
+          "name": "Subway",
+          "kind": "fast_food",
+          "cuisine": "sandwich",
+          "lat": 50.938589,
+          "lng": 6.978418,
+          "distance": 313
+        },
+        {
+          "osm": "node/268421644",
+          "name": "BesteS Döner & Pizzeria",
+          "kind": "fast_food",
+          "cuisine": "kebab, pizza",
+          "lat": 50.936307,
+          "lng": 6.985952,
+          "distance": 325
+        },
+        {
+          "osm": "node/249420160",
+          "name": "Joe Champs",
+          "kind": "restaurant",
+          "cuisine": "burger",
+          "lat": 50.938919,
+          "lng": 6.978013,
+          "distance": 345
+        },
+        {
+          "osm": "node/2689619872",
+          "name": "Döner & Pizza",
+          "kind": "fast_food",
+          "cuisine": "kebab, pizza",
+          "lat": 50.938411,
+          "lng": 6.977869,
+          "distance": 352
+        },
+        {
+          "osm": "node/4363618833",
+          "name": "CoffeeIn",
+          "kind": "cafe",
+          "cuisine": "pancake",
+          "lat": 50.938106,
+          "lng": 6.977791,
+          "distance": 360
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "way/549947941",
+          "name": "Hotel Stadtpalais",
+          "kind": "hotel",
+          "lat": 50.936852,
+          "lng": 6.983692,
+          "distance": 191
+        },
+        {
+          "osm": "way/217750680",
+          "name": "Insel-Hotel",
+          "kind": "hotel",
+          "lat": 50.938874,
+          "lng": 6.977918,
+          "distance": 350
+        },
+        {
+          "osm": "way/283428682",
+          "name": "Hotel Alt Deutz",
+          "kind": "hotel",
+          "lat": 50.937477,
+          "lng": 6.976647,
+          "distance": 452
+        },
+        {
+          "osm": "relation/1173746",
+          "name": "Dorint An der Messe",
+          "kind": "hotel",
+          "lat": 50.942605,
+          "lng": 6.982105,
+          "distance": 460
+        },
+        {
+          "osm": "way/217750625",
+          "name": "Upstairs",
+          "kind": "hotel",
+          "lat": 50.938398,
+          "lng": 6.975691,
+          "distance": 504
+        }
+      ]
+    },
+    "ldlc-arena": {
+      "fetchedAt": "2026-11-29",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "way/378171274",
+          "name": "Brut Butcher",
+          "kind": "fast_food",
+          "cuisine": "barbecue, burger",
+          "lat": 45.768196,
+          "lng": 4.978848,
+          "distance": 170
+        },
+        {
+          "osm": "node/8989302078",
+          "name": "O Grill",
+          "kind": "restaurant",
+          "cuisine": "grill, french",
+          "lat": 45.772203,
+          "lng": 4.980165,
+          "distance": 299
+        },
+        {
+          "osm": "node/11592244297",
+          "name": "Pokawa",
+          "kind": "fast_food",
+          "cuisine": "poke",
+          "lat": 45.766817,
+          "lng": 4.980509,
+          "distance": 304
+        },
+        {
+          "osm": "node/1887922155",
+          "name": "McDonald's",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 45.772251,
+          "lng": 4.977134,
+          "distance": 374
+        },
+        {
+          "osm": "node/2922037745",
+          "name": "Mix'",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 45.772127,
+          "lng": 4.974693,
+          "distance": 500
+        },
+        {
+          "osm": "way/122750584",
+          "name": "La Boqueria",
+          "kind": "restaurant",
+          "cuisine": "french, tapas",
+          "lat": 45.771044,
+          "lng": 4.986433,
+          "distance": 531
+        },
+        {
+          "osm": "way/122750604",
+          "name": "Léon de Bruxelles",
+          "kind": "restaurant",
+          "cuisine": "friture",
+          "lat": 45.770623,
+          "lng": 4.986717,
+          "distance": 539
+        },
+        {
+          "osm": "way/1189733565",
+          "name": "Restaurant Del Arte",
+          "kind": "restaurant",
+          "cuisine": "italian",
+          "lat": 45.771661,
+          "lng": 4.986557,
+          "distance": 565
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "node/6055885502",
+          "name": "Kopster Hôtel",
+          "kind": "hotel",
+          "lat": 45.767297,
+          "lng": 4.982845,
+          "distance": 334
+        },
+        {
+          "osm": "node/4969721538",
+          "name": "Campanile PRIME",
+          "kind": "hotel",
+          "lat": 45.771098,
+          "lng": 4.986565,
+          "distance": 543
+        },
+        {
+          "osm": "way/122750527",
+          "name": "Ibis Styles Lyon Meyzieu Arena Stadium",
+          "kind": "hotel",
+          "lat": 45.770919,
+          "lng": 4.987237,
+          "distance": 587
+        },
+        {
+          "osm": "way/116483935",
+          "name": "B&B Hôtel",
+          "kind": "hotel",
+          "lat": 45.769056,
+          "lng": 4.987834,
+          "distance": 614
+        }
+      ]
+    },
+    "tauron-arena-krakow": {
+      "fetchedAt": "2026-11-29",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "way/455181787",
+          "name": "Pod Jabłonią",
+          "kind": "restaurant",
+          "cuisine": "italian",
+          "lat": 50.06568,
+          "lng": 19.993243,
+          "distance": 257
+        },
+        {
+          "osm": "node/10115023417",
+          "name": "Arena Smaków",
+          "kind": "cafe",
+          "cuisine": "breakfast, coffee shop",
+          "lat": 50.070055,
+          "lng": 19.987085,
+          "distance": 411
+        },
+        {
+          "osm": "node/10115029817",
+          "name": "BURGERiJA",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 50.067124,
+          "lng": 19.985761,
+          "distance": 418
+        },
+        {
+          "osm": "node/5131365134",
+          "name": "Choi's",
+          "kind": "fast_food",
+          "cuisine": "korean",
+          "lat": 50.068954,
+          "lng": 19.984542,
+          "distance": 519
+        },
+        {
+          "osm": "node/7984355930",
+          "name": "Al Forno",
+          "kind": "fast_food",
+          "cuisine": "pizza",
+          "lat": 50.068567,
+          "lng": 19.983988,
+          "distance": 548
+        },
+        {
+          "osm": "node/6326785285",
+          "name": "Dąbskie Jadło",
+          "kind": "restaurant",
+          "cuisine": "polish",
+          "lat": 50.068595,
+          "lng": 19.983919,
+          "distance": 553
+        },
+        {
+          "osm": "node/7984602248",
+          "name": "Bibimbar Korean Bistro",
+          "kind": "fast_food",
+          "cuisine": "korean",
+          "lat": 50.069189,
+          "lng": 19.983686,
+          "distance": 585
+        },
+        {
+          "osm": "way/1089404562",
+          "name": "Costa",
+          "kind": "cafe",
+          "cuisine": "coffee shop",
+          "lat": 50.064015,
+          "lng": 19.997965,
+          "distance": 616
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "way/83521421",
+          "name": "Hotel Justyna",
+          "kind": "hotel",
+          "lat": 50.073303,
+          "lng": 19.996942,
+          "distance": 730
+        },
+        {
+          "osm": "node/6708091449",
+          "name": "DoubleTree by Hilton Krakow Hotel & Convention Center",
+          "kind": "hotel",
+          "lat": 50.064636,
+          "lng": 19.98207,
+          "distance": 759
+        },
+        {
+          "osm": "node/3627124481",
+          "name": "Hampton by Hilton Krakow",
+          "kind": "hotel",
+          "lat": 50.064093,
+          "lng": 19.981969,
+          "distance": 794
+        }
+      ]
+    },
+    "afas-dome": {
+      "fetchedAt": "2026-11-29",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/4803812955",
+          "name": "buurtwerk Dinamo",
+          "kind": "cafe",
+          "lat": 51.229158,
+          "lng": 4.445525,
+          "distance": 366
+        },
+        {
+          "osm": "node/4946103692",
+          "name": "Veranda",
+          "kind": "restaurant",
+          "lat": 51.22783,
+          "lng": 4.4363,
+          "distance": 503
+        },
+        {
+          "osm": "node/4946103693",
+          "name": "Piétrain",
+          "kind": "restaurant",
+          "lat": 51.228583,
+          "lng": 4.433911,
+          "distance": 585
+        },
+        {
+          "osm": "node/4946103694",
+          "name": "Bart-à-Vin",
+          "kind": "restaurant",
+          "lat": 51.228905,
+          "lng": 4.432918,
+          "distance": 632
+        },
+        {
+          "osm": "node/4946000116",
+          "name": "Eetcafé Slachthuis",
+          "kind": "restaurant",
+          "cuisine": "regional",
+          "lat": 51.230385,
+          "lng": 4.431125,
+          "distance": 712
+        },
+        {
+          "osm": "node/4537604389",
+          "name": "Ruby",
+          "kind": "restaurant",
+          "cuisine": "chinese",
+          "lat": 51.229943,
+          "lng": 4.430903,
+          "distance": 734
+        },
+        {
+          "osm": "node/9848330009",
+          "name": "Frituur 't Kroontje",
+          "kind": "fast_food",
+          "cuisine": "friture",
+          "lat": 51.233002,
+          "lng": 4.453103,
+          "distance": 850
+        },
+        {
+          "osm": "node/13019783701",
+          "name": "Si Bon",
+          "kind": "restaurant",
+          "cuisine": "lebanese",
+          "lat": 51.223234,
+          "lng": 4.436971,
+          "distance": 925
+        }
+      ],
+      "hotels": []
     }
   }
 }

@@ -2202,6 +2202,101 @@
           "tripId": "9433666"
         }
       ]
+    },
+    "lanxess-arena": {
+      "fetchedAt": "2026-11-29",
+      "hotels": [
+        {
+          "name": "Hotel Stadtpalais",
+          "lat": 50.936852,
+          "lng": 6.983692,
+          "distance": 191,
+          "agodaId": "9202566",
+          "tripId": "2527388"
+        },
+        {
+          "name": "Insel Hotel",
+          "localName": "Insel-Hotel",
+          "lat": 50.938874,
+          "lng": 6.977918,
+          "distance": 350,
+          "agodaId": "116022",
+          "tripId": "9077240"
+        },
+        {
+          "name": "Hotel Alt Deutz City-Messe-Arena Kontaktloser Self Check-IN",
+          "localName": "Hotel Alt Deutz",
+          "lat": 50.937477,
+          "lng": 6.976647,
+          "distance": 452,
+          "tripId": "716101"
+        },
+        {
+          "name": "Dorint An der Messe Köln",
+          "localName": "Dorint An der Messe",
+          "lat": 50.942605,
+          "lng": 6.982105,
+          "distance": 460,
+          "agodaId": "116063",
+          "tripId": "715848"
+        },
+        {
+          "name": "Hyatt Regency Cologne",
+          "lat": 50.94043,
+          "lng": 6.969529,
+          "distance": 960,
+          "agodaId": "42847",
+          "tripId": "2194578"
+        }
+      ]
+    },
+    "ldlc-arena": {
+      "fetchedAt": "2026-11-29",
+      "hotels": [
+        {
+          "name": "Kopster Hotel Lyon Groupama Stadium",
+          "localName": "Kopster Hôtel",
+          "lat": 45.767297,
+          "lng": 4.982845,
+          "distance": 334,
+          "agodaId": "4156356",
+          "tripId": "15901153"
+        }
+      ]
+    },
+    "tauron-arena-krakow": {
+      "fetchedAt": "2026-11-29",
+      "hotels": [
+        {
+          "name": "Hotel Justyna",
+          "lat": 50.073303,
+          "lng": 19.996942,
+          "distance": 730,
+          "agodaId": "173867",
+          "tripId": "7169228"
+        },
+        {
+          "name": "DoubleTree by Hilton Krakow",
+          "localName": "DoubleTree by Hilton Krakow Hotel & Convention Center",
+          "lat": 50.064636,
+          "lng": 19.98207,
+          "distance": 759,
+          "agodaId": "941800",
+          "tripId": "3037385"
+        },
+        {
+          "name": "Hampton by Hilton Krakow",
+          "lat": 50.064093,
+          "lng": 19.981969,
+          "distance": 794,
+          "agodaId": "1027209",
+          "tripId": "2058345"
+        }
+      ]
+    },
+    "afas-dome": {
+      "fetchedAt": "2026-11-29",
+      "hotels": []
     }
   }
 }

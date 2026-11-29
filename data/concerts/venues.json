@@ -1631,5 +1631,85 @@
         "cityId": 361
       }
     }
+  },
+  {
+    "id": "lanxess-arena",
+    "name": "LANXESS arena",
+    "city": "Cologne",
+    "country": "Germany",
+    "countryCode": "DE",
+    "lat": 50.938497,
+    "lng": 6.982884,
+    "timezone": "Europe/Berlin",
+    "externalIds": {
+      "agoda": {
+        "poi": "220975"
+      },
+      "tripcom": {
+        "cityId": 709
+      }
+    }
+  },
+  {
+    "id": "ldlc-arena",
+    "name": "LDLC Arena",
+    "city": "Lyon",
+    "country": "France",
+    "countryCode": "FR",
+    "lat": 45.769518,
+    "lng": 4.979946,
+    "timezone": "Europe/Paris",
+    "externalIds": {
+      "agoda": {
+        "city": "11361"
+      },
+      "tripcom": {
+        "cityId": 22871,
+        "landmarkId": 53211473,
+        "name": "LDLC Arena",
+        "lat": 45.7692708,
+        "lng": 4.9798538
+      }
+    }
+  },
+  {
+    "id": "tauron-arena-krakow",
+    "name": "TAURON Arena Kraków",
+    "city": "Kraków",
+    "country": "Poland",
+    "countryCode": "PL",
+    "lat": 50.06772,
+    "lng": 19.991549,
+    "timezone": "Europe/Warsaw",
+    "externalIds": {
+      "agoda": {
+        "city": "15790"
+      },
+      "tripcom": {
+        "cityId": 1343
+      }
+    }
+  },
+  {
+    "id": "afas-dome",
+    "name": "AFAS Dome",
+    "city": "Antwerp",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "lat": 51.231103,
+    "lng": 4.441283,
+    "timezone": "Europe/Brussels",
+    "externalIds": {
+      "agoda": {
+        "city": "16169"
+      },
+      "tripcom": {
+        "cityId": 1767,
+        "landmarkId": 8940991,
+        "name": "AFAS Dome",
+        "lat": 51.2311531,
+        "lng": 4.441198
+      }
+    }
   }
 ]
