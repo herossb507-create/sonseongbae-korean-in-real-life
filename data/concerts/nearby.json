@@ -8530,6 +8530,712 @@
         }
       ],
       "hotels": []
+    },
+    "ovo-arena-wembley": {
+      "fetchedAt": "2026-12-07",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/2656138506",
+          "name": "TGI Fridays",
+          "kind": "restaurant",
+          "cuisine": "american",
+          "lat": 51.557201,
+          "lng": -0.282415,
+          "distance": 93
+        },
+        {
+          "osm": "node/13428172801",
+          "name": "itsu",
+          "kind": "fast_food",
+          "cuisine": "asian, sushi",
+          "lat": 51.55753,
+          "lng": -0.281627,
+          "distance": 96
+        },
+        {
+          "osm": "node/3914624973",
+          "name": "Starbucks",
+          "kind": "cafe",
+          "cuisine": "coffee shop",
+          "lat": 51.558723,
+          "lng": -0.281991,
+          "distance": 98
+        },
+        {
+          "osm": "node/13522407806",
+          "name": "Estadio Lounge",
+          "kind": "restaurant",
+          "cuisine": "british",
+          "lat": 51.55794,
+          "lng": -0.281059,
+          "distance": 121
+        },
+        {
+          "osm": "node/13426813835",
+          "name": "Slim Chickens",
+          "kind": "fast_food",
+          "cuisine": "chicken",
+          "lat": 51.556948,
+          "lng": -0.282325,
+          "distance": 122
+        },
+        {
+          "osm": "node/2656011324",
+          "name": "Chaboba",
+          "kind": "restaurant",
+          "cuisine": "bubble tea",
+          "lat": 51.557327,
+          "lng": -0.284233,
+          "distance": 124
+        },
+        {
+          "osm": "node/13522407805",
+          "name": "Five Guys",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 51.558011,
+          "lng": -0.280974,
+          "distance": 126
+        },
+        {
+          "osm": "node/2656135811",
+          "name": "Subway",
+          "kind": "fast_food",
+          "cuisine": "sandwich",
+          "lat": 51.557439,
+          "lng": -0.284462,
+          "distance": 131
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "relation/3505824",
+          "name": "Hilton London Wembley",
+          "kind": "hotel",
+          "lat": 51.557323,
+          "lng": -0.282649,
+          "distance": 76
+        },
+        {
+          "osm": "way/542239047",
+          "name": "Wembley International Hotel",
+          "kind": "hotel",
+          "lat": 51.559862,
+          "lng": -0.283375,
+          "distance": 211
+        },
+        {
+          "osm": "way/963009568",
+          "name": "Premier Inn London Wembley Stadium",
+          "kind": "hotel",
+          "lat": 51.555723,
+          "lng": -0.284134,
+          "distance": 270
+        },
+        {
+          "osm": "way/332402480",
+          "name": "Holiday Inn London Wembley",
+          "kind": "hotel",
+          "lat": 51.555747,
+          "lng": -0.285026,
+          "distance": 294
+        },
+        {
+          "osm": "way/332402487",
+          "name": "Ibis",
+          "kind": "hotel",
+          "lat": 51.555237,
+          "lng": -0.285083,
+          "distance": 345
+        }
+      ]
+    },
+    "forest-national": {
+      "fetchedAt": "2026-12-07",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/13766745301",
+          "name": "La Table du Domaine",
+          "kind": "restaurant",
+          "cuisine": "fine dining, french",
+          "lat": 50.811142,
+          "lng": 4.328831,
+          "distance": 257
+        },
+        {
+          "osm": "node/7510122088",
+          "name": "Pizza Way",
+          "kind": "fast_food",
+          "cuisine": "pizza",
+          "lat": 50.809436,
+          "lng": 4.319686,
+          "distance": 451
+        },
+        {
+          "osm": "node/6699391694",
+          "name": "La Frite de Forest",
+          "kind": "fast_food",
+          "cuisine": "friture",
+          "lat": 50.81221,
+          "lng": 4.319036,
+          "distance": 575
+        },
+        {
+          "osm": "node/12528685482",
+          "name": "Chamas Tacos",
+          "kind": "fast_food",
+          "cuisine": "french tacos",
+          "lat": 50.810299,
+          "lng": 4.317909,
+          "distance": 581
+        },
+        {
+          "osm": "node/6966406044",
+          "name": "Les crêpes d'Alex",
+          "kind": "restaurant",
+          "cuisine": "crepe",
+          "lat": 50.807064,
+          "lng": 4.333819,
+          "distance": 611
+        },
+        {
+          "osm": "node/8952137033",
+          "name": "Loni",
+          "kind": "fast_food",
+          "cuisine": "kebab",
+          "lat": 50.807904,
+          "lng": 4.33663,
+          "distance": 764
+        },
+        {
+          "osm": "node/12212890833",
+          "name": "Au Vieux Spijtigen Duivel",
+          "kind": "restaurant",
+          "cuisine": "regional",
+          "lat": 50.807971,
+          "lng": 4.336723,
+          "distance": 768
+        },
+        {
+          "osm": "node/10648359659",
+          "name": "Les Enfants du Pirée",
+          "kind": "restaurant",
+          "cuisine": "greek",
+          "lat": 50.807214,
+          "lng": 4.336949,
+          "distance": 807
+        }
+      ],
+      "hotels": []
+    },
+    "afas-live": {
+      "fetchedAt": "2026-12-07",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/440356406",
+          "name": "Jinso",
+          "kind": "restaurant",
+          "cuisine": "chinese",
+          "lat": 52.312738,
+          "lng": 4.944758,
+          "distance": 62
+        },
+        {
+          "osm": "node/2862916962",
+          "name": "Villa Don",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 52.312778,
+          "lng": 4.94501,
+          "distance": 77
+        },
+        {
+          "osm": "node/3501002894",
+          "name": "Kurio",
+          "kind": "fast_food",
+          "cuisine": "kebab",
+          "lat": 52.312911,
+          "lng": 4.944775,
+          "distance": 78
+        },
+        {
+          "osm": "node/8901737937",
+          "name": "Dunkin'",
+          "kind": "fast_food",
+          "cuisine": "donut, coffee shop",
+          "lat": 52.313028,
+          "lng": 4.943556,
+          "distance": 92
+        },
+        {
+          "osm": "node/4691439570",
+          "name": "ichi-E",
+          "kind": "restaurant",
+          "cuisine": "japanese",
+          "lat": 52.313107,
+          "lng": 4.945335,
+          "distance": 118
+        },
+        {
+          "osm": "node/2862921341",
+          "name": "Asian Kitchen",
+          "kind": "restaurant",
+          "cuisine": "asian",
+          "lat": 52.31345,
+          "lng": 4.943128,
+          "distance": 147
+        },
+        {
+          "osm": "node/1678977161",
+          "name": "Burger King",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 52.312156,
+          "lng": 4.946419,
+          "distance": 152
+        },
+        {
+          "osm": "node/2862921313",
+          "name": "Burger Bitch",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 52.313199,
+          "lng": 4.942433,
+          "distance": 156
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "node/2862916256",
+          "name": "easyHotel Amsterdam Arena Boulevard",
+          "kind": "hotel",
+          "lat": 52.313178,
+          "lng": 4.944876,
+          "distance": 108
+        },
+        {
+          "osm": "node/717738460",
+          "name": "Hampton by Hilton Amsterdam / Arena Boulevard",
+          "kind": "hotel",
+          "lat": 52.312993,
+          "lng": 4.947748,
+          "distance": 253
+        },
+        {
+          "osm": "node/3686282980",
+          "name": "Courtyard Amsterdam Arena Atlas",
+          "kind": "hotel",
+          "lat": 52.309783,
+          "lng": 4.946434,
+          "distance": 318
+        },
+        {
+          "osm": "node/2862920761",
+          "name": "Holiday Inn Express Amsterdam Arena Towers",
+          "kind": "hotel",
+          "lat": 52.309482,
+          "lng": 4.941995,
+          "distance": 347
+        },
+        {
+          "osm": "node/13265105649",
+          "name": "Jaz in the City",
+          "kind": "hotel",
+          "lat": 52.314354,
+          "lng": 4.938723,
+          "distance": 437
+        }
+      ]
+    },
+    "palacio-de-los-deportes": {
+      "fetchedAt": "2026-12-07",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/14269527706",
+          "name": "200 Sabores",
+          "kind": "restaurant",
+          "cuisine": "regional",
+          "lat": 19.402366,
+          "lng": -99.097197,
+          "distance": 419
+        },
+        {
+          "osm": "node/6645271985",
+          "name": "Pit's",
+          "kind": "restaurant",
+          "lat": 19.40035,
+          "lng": -99.098804,
+          "distance": 558
+        },
+        {
+          "osm": "node/13539295061",
+          "name": "Restaurante el Tecorral",
+          "kind": "restaurant",
+          "lat": 19.399632,
+          "lng": -99.098002,
+          "distance": 655
+        },
+        {
+          "osm": "node/13587985001",
+          "name": "Rica Barbacoa",
+          "kind": "fast_food",
+          "cuisine": "mexican",
+          "lat": 19.413475,
+          "lng": -99.098603,
+          "distance": 916
+        },
+        {
+          "osm": "node/8896135918",
+          "name": "esquites sabrosos",
+          "kind": "fast_food",
+          "lat": 19.396441,
+          "lng": -99.100001,
+          "distance": 986
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "node/14269530909",
+          "name": "WeEnjoy Hotels Aeropuerto CDMX",
+          "kind": "hotel",
+          "lat": 19.402409,
+          "lng": -99.097361,
+          "distance": 404
+        },
+        {
+          "osm": "node/6642109185",
+          "name": "Holiday Inn Express México Aeropuerto",
+          "nameEn": "Holiday Inn Express Mexico Aeropuerto",
+          "kind": "hotel",
+          "lat": 19.400588,
+          "lng": -99.098809,
+          "distance": 532
+        },
+        {
+          "osm": "node/5743102687",
+          "name": "Abarrotes la puerta del sol",
+          "kind": "hotel",
+          "lat": 19.409615,
+          "lng": -99.091992,
+          "distance": 940
+        }
+      ]
+    },
+    "suhai-music-hall": {
+      "fetchedAt": "2026-12-07",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/12950445776",
+          "name": "Pizza Hut",
+          "kind": "restaurant",
+          "cuisine": "pizza",
+          "lat": -23.678395,
+          "lng": -46.698942,
+          "distance": 29
+        },
+        {
+          "osm": "node/12950445773",
+          "name": "McDonald's",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": -23.678017,
+          "lng": -46.698835,
+          "distance": 65
+        },
+        {
+          "osm": "node/12950445774",
+          "name": "Subway",
+          "kind": "fast_food",
+          "cuisine": "sandwich",
+          "lat": -23.679438,
+          "lng": -46.698472,
+          "distance": 128
+        },
+        {
+          "osm": "node/12950445775",
+          "name": "Burger King",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": -23.67895,
+          "lng": -46.697708,
+          "distance": 160
+        },
+        {
+          "osm": "node/12950445777",
+          "name": "Habib's",
+          "kind": "fast_food",
+          "cuisine": "middle eastern",
+          "lat": -23.679272,
+          "lng": -46.697838,
+          "distance": 163
+        },
+        {
+          "osm": "way/1052349680",
+          "name": "Biroska do Ceará",
+          "kind": "restaurant",
+          "cuisine": "nordestina",
+          "lat": -23.672385,
+          "lng": -46.697164,
+          "distance": 711
+        },
+        {
+          "osm": "way/1052349683",
+          "name": "Tradição Mineira",
+          "kind": "restaurant",
+          "cuisine": "mineira, pizza",
+          "lat": -23.672171,
+          "lng": -46.697138,
+          "distance": 734
+        },
+        {
+          "osm": "way/1052527039",
+          "name": "Feijão de Corda III",
+          "kind": "restaurant",
+          "cuisine": "nordestina",
+          "lat": -23.671169,
+          "lng": -46.696758,
+          "distance": 852
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "way/1052349691",
+          "name": "Hotel Lusart",
+          "kind": "hotel",
+          "lat": -23.671395,
+          "lng": -46.696883,
+          "distance": 824
+        },
+        {
+          "osm": "way/1052349693",
+          "name": "Hotel Requinte",
+          "kind": "hotel",
+          "lat": -23.671315,
+          "lng": -46.69709,
+          "distance": 827
+        }
+      ]
+    },
+    "el-corazon-de-bogota-arena": {
+      "fetchedAt": "2026-12-07",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "way/533256065",
+          "name": "Chung King",
+          "kind": "restaurant",
+          "cuisine": "chinese",
+          "lat": 4.649061,
+          "lng": -74.073148,
+          "distance": 461
+        },
+        {
+          "osm": "node/8917789017",
+          "name": "La Burguecia",
+          "kind": "fast_food",
+          "cuisine": "burger, friture",
+          "lat": 4.648958,
+          "lng": -74.072857,
+          "distance": 494
+        },
+        {
+          "osm": "node/5159646314",
+          "name": "Dunkin'",
+          "kind": "fast_food",
+          "cuisine": "donut, coffee shop",
+          "lat": 4.654178,
+          "lng": -74.077633,
+          "distance": 544
+        },
+        {
+          "osm": "node/5178923490",
+          "name": "Pizza",
+          "kind": "fast_food",
+          "cuisine": "pizza",
+          "lat": 4.64374,
+          "lng": -74.077832,
+          "distance": 621
+        },
+        {
+          "osm": "node/5178949541",
+          "name": "Stone",
+          "kind": "restaurant",
+          "cuisine": "pizza",
+          "lat": 4.643684,
+          "lng": -74.077327,
+          "distance": 624
+        },
+        {
+          "osm": "node/5178949547",
+          "name": "Tostao’",
+          "kind": "cafe",
+          "cuisine": "coffee shop",
+          "lat": 4.643608,
+          "lng": -74.077017,
+          "distance": 634
+        },
+        {
+          "osm": "node/4131381548",
+          "name": "Arakawa",
+          "kind": "restaurant",
+          "cuisine": "japanese",
+          "lat": 4.643057,
+          "lng": -74.079393,
+          "distance": 732
+        },
+        {
+          "osm": "way/478121571",
+          "name": "TOSTAO",
+          "kind": "cafe",
+          "cuisine": "panaderia",
+          "lat": 4.644824,
+          "lng": -74.072447,
+          "distance": 733
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "way/533434001",
+          "name": "Burana Hotel",
+          "kind": "hotel",
+          "lat": 4.649524,
+          "lng": -74.080838,
+          "distance": 393
+        },
+        {
+          "osm": "node/5174965979",
+          "name": "La Casona del Rosario",
+          "kind": "hotel",
+          "lat": 4.646977,
+          "lng": -74.073605,
+          "distance": 484
+        },
+        {
+          "osm": "node/8511114449",
+          "name": "Hotel Arena Plaza",
+          "kind": "hotel",
+          "lat": 4.641294,
+          "lng": -74.078746,
+          "distance": 905
+        },
+        {
+          "osm": "node/2597140216",
+          "name": "El Campín",
+          "kind": "hotel",
+          "lat": 4.640983,
+          "lng": -74.074724,
+          "distance": 968
+        },
+        {
+          "osm": "node/5176847651",
+          "name": "Hotel Siar",
+          "kind": "hotel",
+          "lat": 4.641014,
+          "lng": -74.07425,
+          "distance": 981
+        }
+      ]
+    },
+    "santander-arena": {
+      "fetchedAt": "2026-12-07",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/4462554072",
+          "name": "Atai Sushi",
+          "kind": "restaurant",
+          "cuisine": "sushi",
+          "lat": -33.464058,
+          "lng": -70.664795,
+          "distance": 308
+        },
+        {
+          "osm": "node/12720267066",
+          "name": "Johnny Rockets",
+          "kind": "restaurant",
+          "cuisine": "burger",
+          "lat": -33.460127,
+          "lng": -70.663434,
+          "distance": 320
+        },
+        {
+          "osm": "node/9547695953",
+          "name": "Picadelly",
+          "kind": "restaurant",
+          "cuisine": "pizza",
+          "lat": -33.459132,
+          "lng": -70.66427,
+          "distance": 454
+        },
+        {
+          "osm": "node/5578847019",
+          "name": "Subway",
+          "kind": "fast_food",
+          "cuisine": "sandwich",
+          "lat": -33.458395,
+          "lng": -70.664079,
+          "distance": 520
+        },
+        {
+          "osm": "node/12384861203",
+          "name": "Rancho",
+          "kind": "restaurant",
+          "cuisine": "regional",
+          "lat": -33.46835,
+          "lng": -70.660454,
+          "distance": 642
+        },
+        {
+          "osm": "node/4347970489",
+          "name": "Paraiso Marino II",
+          "kind": "restaurant",
+          "cuisine": "peruvian",
+          "lat": -33.456835,
+          "lng": -70.66419,
+          "distance": 686
+        },
+        {
+          "osm": "node/4455574705",
+          "name": "Le Gustó",
+          "kind": "restaurant",
+          "cuisine": "empanada",
+          "lat": -33.456991,
+          "lng": -70.665219,
+          "distance": 706
+        },
+        {
+          "osm": "way/698699811",
+          "name": "KAI NENE",
+          "kind": "restaurant",
+          "cuisine": "1",
+          "lat": -33.467727,
+          "lng": -70.65723,
+          "distance": 707
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "node/3312588678",
+          "name": "Residencial Sol del Maule",
+          "kind": "hotel",
+          "lat": -33.456062,
+          "lng": -70.667007,
+          "distance": 877
+        },
+        {
+          "osm": "node/6103024065",
+          "name": "Alojamiento Domeyko Ceer",
+          "kind": "hotel",
+          "lat": -33.455126,
+          "lng": -70.659253,
+          "distance": 877
+        }
+      ]
     }
   }
 }

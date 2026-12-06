@@ -2987,6 +2987,33 @@
     "lastSeenAt": "2026-10-21"
   },
   {
+    "id": "txt-kaohsiung-arena-2027-03-06",
+    "artistId": "txt",
+    "tour": "STEAL THE WIND World Tour",
+    "date": "2027-03-06",
+    "time": "18:00",
+    "venueId": "kaohsiung-arena",
+    "status": "announced",
+    "ticketOpen": "2026-12-13",
+    "ticketLinks": [
+      {
+        "label": "tixcraft",
+        "url": "https://tixcraft.com/activity/detail/27_txtkh",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://tixcraft.com/activity/detail/27_txtkh",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
+  },
+  {
     "id": "aespa-tokyo-dome-2027-03-07",
     "artistId": "aespa",
     "tour": "SYNK : COMPLæXITY Live Tour",
@@ -3045,6 +3072,33 @@
     "verification": "verified",
     "updatedAt": "2026-10-21",
     "lastSeenAt": "2026-10-21"
+  },
+  {
+    "id": "txt-kaohsiung-arena-2027-03-07",
+    "artistId": "txt",
+    "tour": "STEAL THE WIND World Tour",
+    "date": "2027-03-07",
+    "time": "17:00",
+    "venueId": "kaohsiung-arena",
+    "status": "announced",
+    "ticketOpen": "2026-12-13",
+    "ticketLinks": [
+      {
+        "label": "tixcraft",
+        "url": "https://tixcraft.com/activity/detail/27_txtkh",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://tixcraft.com/activity/detail/27_txtkh",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
   },
   {
     "id": "enhypen-the-o2-2027-03-08",
@@ -3109,6 +3163,27 @@
     "lastSeenAt": "2026-11-29"
   },
   {
+    "id": "babymonster-palacio-de-los-deportes-2027-03-11",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-03-11",
+    "time": "19:30",
+    "venueId": "palacio-de-los-deportes",
+    "status": "announced",
+    "ticketOpen": "2026-12-11",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.be/artist/babymonster-tickets/1307514?language=en-us",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
+  },
+  {
     "id": "bts-philippine-sports-stadium-2027-03-13",
     "artistId": "bts",
     "tour": "ARIRANG World Tour",
@@ -3126,6 +3201,25 @@
     "verification": "verified",
     "updatedAt": "2026-10-21",
     "lastSeenAt": "2026-10-21"
+  },
+  {
+    "id": "babymonster-el-corazon-de-bogota-arena-2027-03-14",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-03-14",
+    "venueId": "el-corazon-de-bogota-arena",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "news",
+        "url": "https://www.publimetro.co/cultura/2026/12/03/babymonster-llegara-por-primera-vez-a-colombia-fecha-y-entradas-para-su-concierto-en-bogota/",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "unverified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
   },
   {
     "id": "bts-philippine-sports-stadium-2027-03-14",
@@ -3167,6 +3261,25 @@
     "lastSeenAt": "2026-10-24"
   },
   {
+    "id": "babymonster-santander-arena-2027-03-16",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-03-16",
+    "venueId": "santander-arena",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "news",
+        "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/babymonster-confirma-concierto-en-santiago-revisa-cuando-sera-y-como-comprar-entradas_20261202/",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "unverified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
+  },
+  {
     "id": "bts-philippine-sports-stadium-2027-03-16",
     "artistId": "bts",
     "tour": "ARIRANG World Tour",
@@ -3184,6 +3297,32 @@
     "verification": "verified",
     "updatedAt": "2026-10-21",
     "lastSeenAt": "2026-10-21"
+  },
+  {
+    "id": "babymonster-suhai-music-hall-2027-03-18",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-03-18",
+    "venueId": "suhai-music-hall",
+    "status": "announced",
+    "ticketOpen": "2026-12-09",
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.com.br/event/babymonster-sao-paulo",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.com.br/event/babymonster",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
   },
   {
     "id": "ateez-the-o2-2027-03-31",
@@ -3210,6 +3349,65 @@
     "verification": "verified",
     "updatedAt": "2026-11-29",
     "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "babymonster-ovo-arena-wembley-2027-03-31",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-03-31",
+    "time": "19:30",
+    "venueId": "ovo-arena-wembley",
+    "status": "announced",
+    "ticketOpen": "2026-12-09",
+    "ticketLinks": [
+      {
+        "label": "AXS",
+        "url": "https://www.axs.com/uk/events/1602483/babymonster-tickets",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ovoarena.co.uk/events/detail/babymonster",
+        "fetchedAt": "2026-12-07"
+      },
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.be/artist/babymonster-tickets/1307514?language=en-us",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "babymonster-forest-national-2027-04-02",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-04-02",
+    "time": "18:00",
+    "venueId": "forest-national",
+    "status": "announced",
+    "ticketOpen": "2026-12-09",
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.be/artist/babymonster-tickets/1307514?language=en-us",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.be/artist/babymonster-tickets/1307514?language=en-us",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
   },
   {
     "id": "aespa-kyocera-dome-2027-04-03",
@@ -3276,6 +3474,38 @@
     "verification": "verified",
     "updatedAt": "2026-11-29",
     "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "babymonster-afas-live-2027-04-04",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-04-04",
+    "time": "19:30",
+    "venueId": "afas-live",
+    "status": "announced",
+    "ticketOpen": "2026-12-09",
+    "ticketLinks": [
+      {
+        "label": "Ticketmaster",
+        "url": "https://www.ticketmaster.nl/artist/babymonster-tickets/1307514",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.afaslive.nl/agenda/babymonster",
+        "fetchedAt": "2026-12-07"
+      },
+      {
+        "source": "official",
+        "url": "https://www.ticketmaster.be/artist/babymonster-tickets/1307514?language=en-us",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
   },
   {
     "id": "ateez-uber-arena-2027-04-07",
@@ -3468,6 +3698,78 @@
     "verification": "verified",
     "updatedAt": "2026-11-15",
     "lastSeenAt": "2026-11-15"
+  },
+  {
+    "id": "babymonster-kspo-dome-2027-05-07",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-05-07",
+    "venueId": "kspo-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "news",
+        "url": "https://sports.khan.co.kr/en/article/202612030919007",
+        "fetchedAt": "2026-12-07"
+      },
+      {
+        "source": "news",
+        "url": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "unverified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "babymonster-kspo-dome-2027-05-08",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-05-08",
+    "venueId": "kspo-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "news",
+        "url": "https://sports.khan.co.kr/en/article/202612030919007",
+        "fetchedAt": "2026-12-07"
+      },
+      {
+        "source": "news",
+        "url": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "unverified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "babymonster-kspo-dome-2027-05-09",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-05-09",
+    "venueId": "kspo-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "news",
+        "url": "https://sports.khan.co.kr/en/article/202612030919007",
+        "fetchedAt": "2026-12-07"
+      },
+      {
+        "source": "news",
+        "url": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
+        "fetchedAt": "2026-12-07"
+      }
+    ],
+    "verification": "unverified",
+    "updatedAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07"
   },
   {
     "id": "stray-kids-lumen-field-2027-05-16",

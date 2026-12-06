@@ -2297,6 +2297,156 @@
     "afas-dome": {
       "fetchedAt": "2026-11-29",
       "hotels": []
+    },
+    "ovo-arena-wembley": {
+      "fetchedAt": "2026-12-07",
+      "hotels": [
+        {
+          "name": "Hilton London Wembley",
+          "lat": 51.557323,
+          "lng": -0.282649,
+          "distance": 76,
+          "agodaId": "301994",
+          "tripId": "2196894"
+        },
+        {
+          "name": "London - Wembley International Hotel",
+          "localName": "Wembley International Hotel",
+          "lat": 51.559862,
+          "lng": -0.283375,
+          "distance": 211,
+          "agodaId": "45047",
+          "tripId": "731020"
+        },
+        {
+          "name": "Premier Inn London Wembley Stadium",
+          "lat": 51.555723,
+          "lng": -0.284134,
+          "distance": 270,
+          "agodaId": "77652752",
+          "tripId": "49526043"
+        },
+        {
+          "name": "Holiday Inn London - Wembley, an IHG Hotel",
+          "localName": "Holiday Inn London Wembley",
+          "lat": 51.555747,
+          "lng": -0.285026,
+          "distance": 294,
+          "tripId": "2187572"
+        }
+      ]
+    },
+    "forest-national": {
+      "fetchedAt": "2026-12-07",
+      "hotels": []
+    },
+    "afas-live": {
+      "fetchedAt": "2026-12-07",
+      "hotels": [
+        {
+          "name": "easyHotel Amsterdam Arena Boulevard",
+          "lat": 52.313178,
+          "lng": 4.944876,
+          "distance": 108,
+          "agodaId": "1608102",
+          "tripId": "8839830"
+        },
+        {
+          "name": "Hampton by Hilton Amsterdam Arena Boulevard",
+          "localName": "Hampton by Hilton Amsterdam / Arena Boulevard",
+          "lat": 52.312993,
+          "lng": 4.947748,
+          "distance": 253,
+          "agodaId": "487205",
+          "tripId": "2225982"
+        },
+        {
+          "name": "Courtyard by Marriott Amsterdam Arena Atlas",
+          "localName": "Courtyard Amsterdam Arena Atlas",
+          "lat": 52.309783,
+          "lng": 4.946434,
+          "distance": 318,
+          "tripId": "2972374"
+        },
+        {
+          "name": "Holiday Inn Express Amsterdam Arena Towers",
+          "lat": 52.309482,
+          "lng": 4.941995,
+          "distance": 347,
+          "tripId": "5128464"
+        },
+        {
+          "name": "Jaz in The City Amsterdam",
+          "localName": "Jaz in the City",
+          "lat": 52.314354,
+          "lng": 4.938723,
+          "distance": 437,
+          "agodaId": "1031019",
+          "tripId": "3045271"
+        }
+      ]
+    },
+    "palacio-de-los-deportes": {
+      "fetchedAt": "2026-12-07",
+      "hotels": [
+        {
+          "name": "WeEnjoy Hotels Grand Prix Aeropuerto Cdmx",
+          "localName": "WeEnjoy Hotels Aeropuerto CDMX",
+          "lat": 19.402409,
+          "lng": -99.097361,
+          "distance": 404,
+          "agodaId": "168000",
+          "tripId": "2575293"
+        },
+        {
+          "name": "Holiday Inn Express MEXICO AEROPUERTO by IHG",
+          "localName": "Holiday Inn Express México Aeropuerto",
+          "lat": 19.400588,
+          "lng": -99.098809,
+          "distance": 532,
+          "agodaId": "1249360",
+          "tripId": "8990974"
+        }
+      ]
+    },
+    "suhai-music-hall": {
+      "fetchedAt": "2026-12-07",
+      "hotels": []
+    },
+    "el-corazon-de-bogota-arena": {
+      "fetchedAt": "2026-12-07",
+      "hotels": [
+        {
+          "name": "Hotel Burana",
+          "localName": "Burana Hotel",
+          "lat": 4.649524,
+          "lng": -74.080838,
+          "distance": 393,
+          "agodaId": "1506102",
+          "tripId": "9957887"
+        },
+        {
+          "name": "Hotel Arena Plaza Inn",
+          "localName": "Hotel Arena Plaza",
+          "lat": 4.641294,
+          "lng": -74.078746,
+          "distance": 905,
+          "agodaId": "59499968"
+        },
+        {
+          "name": "Hotel El Campin",
+          "localName": "El Campín",
+          "lat": 4.640983,
+          "lng": -74.074724,
+          "distance": 968,
+          "agodaId": "187616",
+          "tripId": "3160725"
+        }
+      ]
+    },
+    "santander-arena": {
+      "fetchedAt": "2026-12-07",
+      "hotels": []
     }
   }
 }

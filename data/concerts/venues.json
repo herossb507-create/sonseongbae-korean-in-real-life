@@ -1711,5 +1711,147 @@
         "lng": 4.441198
       }
     }
+  },
+  {
+    "id": "ovo-arena-wembley",
+    "name": "OVO Arena Wembley",
+    "city": "London",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "lat": 51.558,
+    "lng": -0.2828,
+    "timezone": "Europe/London",
+    "externalIds": {
+      "agoda": {
+        "city": "233"
+      },
+      "tripcom": {
+        "cityId": 338
+      }
+    }
+  },
+  {
+    "id": "forest-national",
+    "name": "Forest National",
+    "city": "Brussels",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "lat": 50.8096,
+    "lng": 4.3261,
+    "timezone": "Europe/Brussels",
+    "externalIds": {
+      "agoda": {
+        "poi": "94153"
+      },
+      "tripcom": {
+        "cityId": 196,
+        "landmarkId": 21235987,
+        "name": "Forest National",
+        "lat": 50.8100455,
+        "lng": 4.3259702
+      }
+    }
+  },
+  {
+    "id": "afas-live",
+    "name": "AFAS Live",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "lat": 52.3123,
+    "lng": 4.9442,
+    "timezone": "Europe/Amsterdam",
+    "externalIds": {
+      "agoda": {
+        "poi": "1897676"
+      },
+      "tripcom": {
+        "cityId": 176
+      }
+    }
+  },
+  {
+    "id": "palacio-de-los-deportes",
+    "name": "Palacio de los Deportes",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "lat": 19.4053,
+    "lng": -99.0997,
+    "timezone": "America/Mexico_City",
+    "externalIds": {
+      "agoda": {
+        "poi": "1516127"
+      },
+      "tripcom": {
+        "cityId": 691
+      }
+    }
+  },
+  {
+    "id": "suhai-music-hall",
+    "name": "Suhai Music Hall",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "lat": -23.6785,
+    "lng": -46.6992,
+    "timezone": "America/Sao_Paulo",
+    "externalIds": {
+      "agoda": {
+        "city": "16638"
+      },
+      "tripcom": {
+        "cityId": 415,
+        "landmarkId": 0,
+        "name": "Suhai Music Hall",
+        "lat": -23.6784636,
+        "lng": -46.6988985
+      }
+    }
+  },
+  {
+    "id": "el-corazon-de-bogota-arena",
+    "name": "El Corazón de Bogotá Arena",
+    "city": "Bogotá",
+    "country": "Colombia",
+    "countryCode": "CO",
+    "lat": 4.6493,
+    "lng": -74.0773,
+    "timezone": "America/Bogota",
+    "externalIds": {
+      "agoda": {
+        "city": "4926"
+      },
+      "tripcom": {
+        "cityId": 824,
+        "landmarkId": 15540402,
+        "name": "Movistar Arena",
+        "lat": 4.6493345,
+        "lng": -74.0772439
+      }
+    }
+  },
+  {
+    "id": "santander-arena",
+    "name": "Santander Arena",
+    "city": "Santiago",
+    "country": "Chile",
+    "countryCode": "CL",
+    "lat": -33.4627,
+    "lng": -70.6619,
+    "timezone": "America/Santiago",
+    "externalIds": {
+      "agoda": {
+        "city": "86197"
+      },
+      "tripcom": {
+        "cityId": 852,
+        "landmarkId": 16954704,
+        "name": "Movistar Arena",
+        "lat": -33.4625726,
+        "lng": -70.661695
+      }
+    }
   }
 ]
