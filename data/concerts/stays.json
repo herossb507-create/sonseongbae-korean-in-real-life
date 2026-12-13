@@ -2447,6 +2447,55 @@
     "santander-arena": {
       "fetchedAt": "2026-12-07",
       "hotels": []
+    },
+    "gocheok-sky-dome": {
+      "fetchedAt": "2026-12-13",
+      "hotels": []
+    },
+    "ariake-arena": {
+      "fetchedAt": "2026-12-13",
+      "hotels": [
+        {
+          "name": "Far East Village Hotel Tokyo Ariake",
+          "localName": "Far East Village Hotel Ariake",
+          "lat": 35.640241,
+          "lng": 139.791685,
+          "distance": 425,
+          "agodaId": "7482511",
+          "tripId": "39464138"
+        },
+        {
+          "name": "Villa Fontaine Grand Tokyo Ariake",
+          "localName": "ヴィラフォンテーヌ グランド東京有明",
+          "lat": 35.637488,
+          "lng": 139.791516,
+          "distance": 700,
+          "agodaId": "11132880",
+          "tripId": "49507702"
+        },
+        {
+          "name": "Hotel Monday Premium Toyosu",
+          "localName": "Hotel MONday TOYOSU",
+          "lat": 35.649032,
+          "lng": 139.800971,
+          "distance": 865,
+          "agodaId": "5393192",
+          "tripId": "23931429"
+        },
+        {
+          "name": "DoubleTree by Hilton Tokyo Ariake",
+          "localName": "ダブルツリーbyヒルトン 東京有明",
+          "lat": 35.634484,
+          "lng": 139.792428,
+          "distance": 998,
+          "agodaId": "4836732",
+          "tripId": "19889495"
+        }
+      ]
+    },
+    "beach-city-international-stadium": {
+      "fetchedAt": "2026-12-13",
+      "hotels": []
     }
   }
 }

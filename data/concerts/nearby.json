@@ -9236,6 +9236,266 @@
           "distance": 877
         }
       ]
+    },
+    "gocheok-sky-dome": {
+      "fetchedAt": "2026-12-13",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/13986043152",
+          "name": "BBQ치킨",
+          "nameEn": "bb.q Olive Chicken Cafe",
+          "kind": "restaurant",
+          "cuisine": "chicken",
+          "lat": 37.497675,
+          "lng": 126.867373,
+          "distance": 63
+        },
+        {
+          "osm": "node/13986043153",
+          "name": "탐앤탐스",
+          "nameEn": "Tom N Toms",
+          "kind": "cafe",
+          "cuisine": "coffee shop, pretzel",
+          "lat": 37.497585,
+          "lng": 126.867219,
+          "distance": 69
+        },
+        {
+          "osm": "way/468441832",
+          "name": "맥도날드",
+          "nameEn": "McDonald's",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 37.497249,
+          "lng": 126.863554,
+          "distance": 330
+        },
+        {
+          "osm": "node/368955113",
+          "name": "세꼬시회집",
+          "nameEn": "Seggosi Fish Restaurant",
+          "kind": "restaurant",
+          "cuisine": "seafood",
+          "lat": 37.496514,
+          "lng": 126.873587,
+          "distance": 602
+        },
+        {
+          "osm": "node/13026347200",
+          "name": "공차",
+          "nameEn": "Gong Cha",
+          "kind": "cafe",
+          "cuisine": "bubble tea",
+          "lat": 37.499149,
+          "lng": 126.858862,
+          "distance": 734
+        },
+        {
+          "osm": "node/13026347196",
+          "name": "스타벅스",
+          "nameEn": "Starbucks",
+          "kind": "cafe",
+          "cuisine": "coffee shop",
+          "lat": 37.499358,
+          "lng": 126.8581,
+          "distance": 804
+        },
+        {
+          "osm": "way/469044555",
+          "name": "투썸플레이스",
+          "nameEn": "A Twosome Place",
+          "kind": "cafe",
+          "cuisine": "coffee shop",
+          "lat": 37.494161,
+          "lng": 126.858917,
+          "distance": 850
+        },
+        {
+          "osm": "node/7650964857",
+          "name": "맘스터치",
+          "nameEn": "Mom's Touch",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 37.494059,
+          "lng": 126.858354,
+          "distance": 899
+        }
+      ],
+      "hotels": []
+    },
+    "ariake-arena": {
+      "fetchedAt": "2026-12-13",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/3179661471",
+          "name": "菊屋",
+          "nameEn": "Kikuya",
+          "kind": "restaurant",
+          "cuisine": "chinese",
+          "lat": 35.645209,
+          "lng": 139.799807,
+          "distance": 524
+        },
+        {
+          "osm": "node/3179660196",
+          "name": "ピザーラ",
+          "nameEn": "Pizza-La",
+          "kind": "fast_food",
+          "cuisine": "pizza",
+          "lat": 35.645248,
+          "lng": 139.800202,
+          "distance": 559
+        },
+        {
+          "osm": "node/12560713936",
+          "name": "ドミノ・ピザ",
+          "nameEn": "Domino's Pizza",
+          "kind": "fast_food",
+          "cuisine": "pizza",
+          "lat": 35.638481,
+          "lng": 139.792333,
+          "distance": 570
+        },
+        {
+          "osm": "node/12560713940",
+          "name": "ゴクゴク",
+          "nameEn": "GOKUGOKU",
+          "kind": "fast_food",
+          "cuisine": "juice",
+          "lat": 35.638349,
+          "lng": 139.792685,
+          "distance": 574
+        },
+        {
+          "osm": "node/3127816609",
+          "name": "ほっともっと",
+          "nameEn": "Hotto Motto",
+          "kind": "fast_food",
+          "cuisine": "japanese",
+          "lat": 35.645674,
+          "lng": 139.800898,
+          "distance": 636
+        },
+        {
+          "osm": "node/12560713932",
+          "name": "バーガーキング",
+          "nameEn": "Burger King",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 35.637807,
+          "lng": 139.791274,
+          "distance": 677
+        },
+        {
+          "osm": "node/3127816606",
+          "name": "すき家",
+          "nameEn": "Sukiya",
+          "kind": "fast_food",
+          "cuisine": "beef bowl",
+          "lat": 35.645941,
+          "lng": 139.801585,
+          "distance": 704
+        },
+        {
+          "osm": "node/10582774726",
+          "name": "天ぷら 天房",
+          "nameEn": "Tenfusa Tempura",
+          "kind": "restaurant",
+          "cuisine": "fish",
+          "lat": 35.644857,
+          "lng": 139.785895,
+          "distance": 797
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "way/1031355651",
+          "name": "Far East Village Hotel Ariake",
+          "kind": "hotel",
+          "lat": 35.640241,
+          "lng": 139.791685,
+          "distance": 425
+        },
+        {
+          "osm": "way/1357127326",
+          "name": "ヴィラフォンテーヌ グランド東京有明",
+          "nameEn": "Villa Fontaine Ariake",
+          "kind": "hotel",
+          "lat": 35.637488,
+          "lng": 139.791516,
+          "distance": 700
+        },
+        {
+          "osm": "way/161393538",
+          "name": "Hotel MONday TOYOSU",
+          "kind": "hotel",
+          "lat": 35.649032,
+          "lng": 139.800971,
+          "distance": 865
+        },
+        {
+          "osm": "way/1419617159",
+          "name": "ダブルツリーbyヒルトン 東京有明",
+          "nameEn": "DoubleTree by Hilton Tokyo Ariake",
+          "kind": "hotel",
+          "lat": 35.634484,
+          "lng": 139.792428,
+          "distance": 998
+        }
+      ]
+    },
+    "beach-city-international-stadium": {
+      "fetchedAt": "2026-12-13",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/11289453146",
+          "name": "Ombak Laut",
+          "kind": "restaurant",
+          "cuisine": "indonesian",
+          "lat": -6.116948,
+          "lng": 106.856699,
+          "distance": 171
+        },
+        {
+          "osm": "node/11289453143",
+          "name": "Walking Drums",
+          "kind": "restaurant",
+          "cuisine": "regional",
+          "lat": -6.115798,
+          "lng": 106.85843,
+          "distance": 204
+        },
+        {
+          "osm": "node/11289453144",
+          "name": "Jimbaran",
+          "kind": "restaurant",
+          "cuisine": "indonesian",
+          "lat": -6.115378,
+          "lng": 106.858813,
+          "distance": 259
+        },
+        {
+          "osm": "way/1218851818",
+          "name": "Kafe Hoax",
+          "kind": "cafe",
+          "lat": -6.11926,
+          "lng": 106.851702,
+          "distance": 731
+        },
+        {
+          "osm": "way/511610758",
+          "name": "McDonald's",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": -6.119992,
+          "lng": 106.849645,
+          "distance": 972
+        }
+      ],
+      "hotels": []
     }
   }
 }

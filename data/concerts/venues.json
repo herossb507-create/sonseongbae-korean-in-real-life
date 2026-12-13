@@ -1853,5 +1853,67 @@
         "lng": -70.661695
       }
     }
+  },
+  {
+    "id": "gocheok-sky-dome",
+    "name": "Gocheok Sky Dome",
+    "city": "Seoul",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "lat": 37.4982,
+    "lng": 126.8671,
+    "timezone": "Asia/Seoul",
+    "externalIds": {
+      "agoda": {
+        "poi": "249197"
+      },
+      "tripcom": {
+        "cityId": 274
+      }
+    }
+  },
+  {
+    "id": "ariake-arena",
+    "name": "Ariake Arena",
+    "city": "Tokyo",
+    "country": "Japan",
+    "countryCode": "JP",
+    "lat": 35.6433,
+    "lng": 139.7945,
+    "timezone": "Asia/Tokyo",
+    "externalIds": {
+      "agoda": {
+        "city": "5085"
+      },
+      "tripcom": {
+        "cityId": 228,
+        "landmarkId": 22867447,
+        "name": "Ariake Arena",
+        "lat": 35.6433644,
+        "lng": 139.7943083
+      }
+    }
+  },
+  {
+    "id": "beach-city-international-stadium",
+    "name": "Beach City International Stadium",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "lat": -6.1176,
+    "lng": 106.8581,
+    "timezone": "Asia/Jakarta",
+    "externalIds": {
+      "agoda": {
+        "city": "8691"
+      },
+      "tripcom": {
+        "cityId": 131596,
+        "landmarkId": 9548327,
+        "name": "Beach City International Stadium",
+        "lat": -6.1177907,
+        "lng": 106.8580394
+      }
+    }
   }
 ]

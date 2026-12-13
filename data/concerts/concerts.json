@@ -1680,19 +1680,31 @@
     "artistId": "boynextdoor",
     "tour": "KNOCK ON Vol.2 Tour",
     "date": "2026-12-26",
+    "time": "17:00",
     "venueId": "unifi-arena",
     "status": "announced",
-    "ticketLinks": [],
+    "ticketLinks": [
+      {
+        "label": "Fantopia",
+        "url": "https://www.fantopia.io/shows/malaysia/boynextdoor-tour-knock-on-vol2-kuala-lumpur.html",
+        "kind": "primary"
+      }
+    ],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.fantopia.io/shows/malaysia/boynextdoor-tour-knock-on-vol2-kuala-lumpur.html",
+        "fetchedAt": "2026-12-13"
+      },
       {
         "source": "news",
         "url": "https://www.businesstoday.com.my/2026/05/14/boynextdoors-first-malaysia-concert-is-officially-happening/",
         "fetchedAt": "2026-10-24"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-10-24",
-    "lastSeenAt": "2026-10-24"
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "bts-gbk-main-stadium-2026-12-26",
@@ -1832,6 +1844,32 @@
     "lastSeenAt": "2026-10-21"
   },
   {
+    "id": "stray-kids-gocheok-sky-dome-2027-01-01",
+    "artistId": "stray-kids",
+    "tour": "RUN IT World Tour",
+    "date": "2027-01-01",
+    "time": "18:00",
+    "venueId": "gocheok-sky-dome",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "NOL Ticket",
+        "url": "https://nol.yanolja.com/ticket/products/26016788",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://nol.yanolja.com/ticket/products/26016788",
+        "fetchedAt": "2026-12-13"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
+  },
+  {
     "id": "nct-127-taipei-arena-2027-01-02",
     "artistId": "nct-127",
     "tour": "NEO CITY – THE REDLINE",
@@ -1848,7 +1886,33 @@
     ],
     "verification": "unverified",
     "updatedAt": "2026-10-19",
-    "lastSeenAt": "2026-10-19"
+    "lastSeenAt": "2026-12-13"
+  },
+  {
+    "id": "stray-kids-gocheok-sky-dome-2027-01-02",
+    "artistId": "stray-kids",
+    "tour": "RUN IT World Tour",
+    "date": "2027-01-02",
+    "time": "17:00",
+    "venueId": "gocheok-sky-dome",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "NOL Ticket",
+        "url": "https://nol.yanolja.com/ticket/products/26016788",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://nol.yanolja.com/ticket/products/26016788",
+        "fetchedAt": "2026-12-13"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "txt-tokyo-dome-2027-01-07",
@@ -1980,10 +2044,16 @@
     "artistId": "nct-127",
     "tour": "NEO CITY – THE REDLINE",
     "date": "2027-01-09",
+    "time": "16:00",
     "venueId": "unifi-arena",
     "status": "announced",
     "ticketLinks": [],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://starplanet.com.my/show/nct127kl2027/",
+        "fetchedAt": "2026-12-13"
+      },
       {
         "source": "news",
         "url": "https://says.com/my/entertainment/nct-127-adds-kuala-lumpur-to-their-world-tour-in-january-2027",
@@ -1995,9 +2065,9 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-10-24",
-    "lastSeenAt": "2026-11-22"
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "babymonster-asiaworld-arena-2027-01-10",
@@ -2290,17 +2360,28 @@
     "date": "2027-01-23",
     "venueId": "jakarta-international-stadium",
     "status": "announced",
-    "ticketLinks": [],
+    "ticketLinks": [
+      {
+        "label": "Loket (enhypeninjakarta.com)",
+        "url": "https://enhypeninjakarta.com/",
+        "kind": "primary"
+      }
+    ],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.pk-ent.com/whats-on/enhypen-world-tour-blood-saga-in-jakarta",
+        "fetchedAt": "2026-12-13"
+      },
       {
         "source": "news",
         "url": "https://www.indonesia.travel/gb/en/events/event-detail/enhypen-jakarta",
         "fetchedAt": "2026-10-24"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-10-24",
-    "lastSeenAt": "2026-10-24"
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "aespa-royal-arena-2027-01-24",
@@ -2377,6 +2458,32 @@
     "verification": "verified",
     "updatedAt": "2026-10-24",
     "lastSeenAt": "2026-10-24"
+  },
+  {
+    "id": "boynextdoor-impact-arena-2027-01-30",
+    "artistId": "boynextdoor",
+    "tour": "KNOCK ON Vol.2 Tour",
+    "date": "2027-01-30",
+    "time": "18:00",
+    "venueId": "impact-arena",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "Thai Ticket Major",
+        "url": "https://www.thaiticketmajor.com/concert/boynextdoor-tour-knock-on-vol2-in-bangkok.html",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.thaiticketmajor.com/concert/boynextdoor-tour-knock-on-vol2-in-bangkok.html",
+        "fetchedAt": "2026-12-13"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "txt-kyocera-dome-2027-01-30",
@@ -3184,6 +3291,26 @@
     "lastSeenAt": "2026-12-07"
   },
   {
+    "id": "zerobaseone-ariake-arena-2027-03-12",
+    "artistId": "zerobaseone",
+    "tour": "INTO THE V World Tour",
+    "date": "2027-03-12",
+    "time": "19:00",
+    "venueId": "ariake-arena",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://zerobaseone.jp/feature/2027zwt_intothev",
+        "fetchedAt": "2026-12-13"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
+  },
+  {
     "id": "bts-philippine-sports-stadium-2027-03-13",
     "artistId": "bts",
     "tour": "ARIRANG World Tour",
@@ -3203,6 +3330,45 @@
     "lastSeenAt": "2026-10-21"
   },
   {
+    "id": "txt-unifi-arena-2027-03-13",
+    "artistId": "txt",
+    "tour": "STEAL THE WIND World Tour",
+    "date": "2027-03-13",
+    "venueId": "unifi-arena",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://ibighit.com/en/txt/tour/",
+        "fetchedAt": "2026-12-13"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
+  },
+  {
+    "id": "zerobaseone-ariake-arena-2027-03-13",
+    "artistId": "zerobaseone",
+    "tour": "INTO THE V World Tour",
+    "date": "2027-03-13",
+    "time": "18:00",
+    "venueId": "ariake-arena",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://zerobaseone.jp/feature/2027zwt_intothev",
+        "fetchedAt": "2026-12-13"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
+  },
+  {
     "id": "babymonster-el-corazon-de-bogota-arena-2027-03-14",
     "artistId": "babymonster",
     "tour": "CHOOM World Tour",
@@ -3219,7 +3385,7 @@
     ],
     "verification": "unverified",
     "updatedAt": "2026-12-07",
-    "lastSeenAt": "2026-12-07"
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "bts-philippine-sports-stadium-2027-03-14",
@@ -3261,23 +3427,54 @@
     "lastSeenAt": "2026-10-24"
   },
   {
+    "id": "zerobaseone-ariake-arena-2027-03-14",
+    "artistId": "zerobaseone",
+    "tour": "INTO THE V World Tour",
+    "date": "2027-03-14",
+    "time": "16:00",
+    "venueId": "ariake-arena",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://zerobaseone.jp/feature/2027zwt_intothev",
+        "fetchedAt": "2026-12-13"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
+  },
+  {
     "id": "babymonster-santander-arena-2027-03-16",
     "artistId": "babymonster",
     "tour": "CHOOM World Tour",
     "date": "2027-03-16",
     "venueId": "santander-arena",
     "status": "announced",
-    "ticketLinks": [],
+    "ticketLinks": [
+      {
+        "label": "PuntoTicket",
+        "url": "https://www.puntoticket.com/babymonster-live-scl-2027",
+        "kind": "primary"
+      }
+    ],
     "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.puntoticket.com/babymonster-live-scl-2027",
+        "fetchedAt": "2026-12-13"
+      },
       {
         "source": "news",
         "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/babymonster-confirma-concierto-en-santiago-revisa-cuando-sera-y-como-comprar-entradas_20261202/",
         "fetchedAt": "2026-12-07"
       }
     ],
-    "verification": "unverified",
-    "updatedAt": "2026-12-07",
-    "lastSeenAt": "2026-12-07"
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "bts-philippine-sports-stadium-2027-03-16",
@@ -3323,6 +3520,36 @@
     "verification": "verified",
     "updatedAt": "2026-12-07",
     "lastSeenAt": "2026-12-07"
+  },
+  {
+    "id": "txt-beach-city-international-stadium-2027-03-20",
+    "artistId": "txt",
+    "tour": "STEAL THE WIND World Tour",
+    "date": "2027-03-20",
+    "venueId": "beach-city-international-stadium",
+    "status": "announced",
+    "ticketLinks": [
+      {
+        "label": "tiket.com",
+        "url": "https://www.tiket.com/en-us/to-do/txt-jakarta",
+        "kind": "primary"
+      }
+    ],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://ibighit.com/en/txt/tour/",
+        "fetchedAt": "2026-12-13"
+      },
+      {
+        "source": "official",
+        "url": "https://www.tiket.com/en-us/to-do/txt-jakarta",
+        "fetchedAt": "2026-12-13"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "ateez-the-o2-2027-03-31",
@@ -3721,7 +3948,7 @@
     ],
     "verification": "unverified",
     "updatedAt": "2026-12-07",
-    "lastSeenAt": "2026-12-07"
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "babymonster-kspo-dome-2027-05-08",
@@ -3745,7 +3972,7 @@
     ],
     "verification": "unverified",
     "updatedAt": "2026-12-07",
-    "lastSeenAt": "2026-12-07"
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "babymonster-kspo-dome-2027-05-09",
@@ -3769,7 +3996,7 @@
     ],
     "verification": "unverified",
     "updatedAt": "2026-12-07",
-    "lastSeenAt": "2026-12-07"
+    "lastSeenAt": "2026-12-13"
   },
   {
     "id": "stray-kids-lumen-field-2027-05-16",
