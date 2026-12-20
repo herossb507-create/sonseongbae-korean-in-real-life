@@ -9496,6 +9496,343 @@
         }
       ],
       "hotels": []
+    },
+    "sapporo-dome": {
+      "fetchedAt": "2026-12-20",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/4124936889",
+          "name": "MEN-EIJI 月寒FACTORY",
+          "kind": "restaurant",
+          "cuisine": "ramen",
+          "lat": 43.015165,
+          "lng": 141.414543,
+          "distance": 180
+        },
+        {
+          "osm": "node/4124935589",
+          "name": "RAMAI",
+          "kind": "restaurant",
+          "cuisine": "curry, asian",
+          "lat": 43.015221,
+          "lng": 141.414653,
+          "distance": 187
+        },
+        {
+          "osm": "node/4125054890",
+          "name": "ラーメン山岡家",
+          "nameEn": "Ramen Yamaokaya",
+          "kind": "restaurant",
+          "cuisine": "ramen",
+          "lat": 43.018531,
+          "lng": 141.407791,
+          "distance": 489
+        },
+        {
+          "osm": "node/11932791458",
+          "name": "マクドナルド",
+          "nameEn": "McDonald's",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 43.018831,
+          "lng": 141.407409,
+          "distance": 534
+        },
+        {
+          "osm": "node/4368829496",
+          "name": "ガスト",
+          "nameEn": "Gusto",
+          "kind": "restaurant",
+          "cuisine": "western, japanese",
+          "lat": 43.018894,
+          "lng": 141.406018,
+          "distance": 629
+        },
+        {
+          "osm": "node/4591874295",
+          "name": "ブルスタオラムー",
+          "nameEn": "BLUSTA",
+          "kind": "restaurant",
+          "cuisine": "barbecue",
+          "lat": 43.020601,
+          "lng": 141.418629,
+          "distance": 730
+        },
+        {
+          "osm": "node/4522475102",
+          "name": "はま寿司",
+          "nameEn": "Hamasushi",
+          "kind": "fast_food",
+          "cuisine": "sushi",
+          "lat": 43.023139,
+          "lng": 141.41509,
+          "distance": 843
+        },
+        {
+          "osm": "node/7855817547",
+          "name": "とんでん",
+          "nameEn": "Tonden",
+          "kind": "restaurant",
+          "cuisine": "japanese",
+          "lat": 43.010849,
+          "lng": 141.422531,
+          "distance": 984
+        }
+      ],
+      "hotels": []
+    },
+    "japan-national-stadium": {
+      "fetchedAt": "2026-12-20",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/3012473506",
+          "name": "モスバーガーPREMIUM",
+          "nameEn": "MOS Burger",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 35.678806,
+          "lng": 139.71063,
+          "distance": 278
+        },
+        {
+          "osm": "node/3012473518",
+          "name": "日高屋",
+          "nameEn": "Hidakaya",
+          "kind": "fast_food",
+          "cuisine": "noodle",
+          "lat": 35.679509,
+          "lng": 139.710709,
+          "distance": 309
+        },
+        {
+          "osm": "node/5617274619",
+          "name": "ルノアール",
+          "nameEn": "Renoir",
+          "kind": "cafe",
+          "cuisine": "coffee shop",
+          "lat": 35.680921,
+          "lng": 139.710105,
+          "distance": 455
+        },
+        {
+          "osm": "node/5863645239",
+          "name": "エミリア",
+          "nameEn": "Emilia",
+          "kind": "restaurant",
+          "cuisine": "italian",
+          "lat": 35.674288,
+          "lng": 139.710748,
+          "distance": 472
+        },
+        {
+          "osm": "node/11682781396",
+          "name": "手打蕎麦 松永",
+          "nameEn": "Matsunaga",
+          "kind": "restaurant",
+          "cuisine": "soba",
+          "lat": 35.673483,
+          "lng": 139.710141,
+          "distance": 577
+        },
+        {
+          "osm": "node/12262440965",
+          "name": "バーガーキング",
+          "nameEn": "Burger King",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 35.680021,
+          "lng": 139.719876,
+          "distance": 622
+        },
+        {
+          "osm": "node/12709272201",
+          "name": "柔和",
+          "nameEn": "newwa",
+          "kind": "cafe",
+          "cuisine": "coffee shop",
+          "lat": 35.671347,
+          "lng": 139.71317,
+          "distance": 729
+        },
+        {
+          "osm": "node/2533396949",
+          "name": "第一神宮",
+          "nameEn": "Daiichi Jingu",
+          "kind": "restaurant",
+          "cuisine": "korean",
+          "lat": 35.671174,
+          "lng": 139.713382,
+          "distance": 748
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "way/791984367",
+          "name": "Mitsui Garden Hotel Jingugaien Tokyo Premier",
+          "kind": "hotel",
+          "lat": 35.680031,
+          "lng": 139.715705,
+          "distance": 310
+        },
+        {
+          "osm": "node/5681657730",
+          "name": "日本青年館ホテル",
+          "nameEn": "Nippon Seinenkan Hotel",
+          "kind": "hotel",
+          "lat": 35.674,
+          "lng": 139.7155,
+          "distance": 470
+        },
+        {
+          "osm": "node/5680761261",
+          "name": "外苑ホテル",
+          "kind": "hotel",
+          "lat": 35.683293,
+          "lng": 139.717019,
+          "distance": 679
+        },
+        {
+          "osm": "node/7850608237",
+          "name": "The Aoyama Grand Hotel",
+          "kind": "hotel",
+          "lat": 35.669431,
+          "lng": 139.715818,
+          "distance": 965
+        }
+      ]
+    },
+    "gmo-arena-saitama": {
+      "fetchedAt": "2026-12-20",
+      "radius": 1000,
+      "food": [
+        {
+          "osm": "node/299215846",
+          "name": "スターバックス",
+          "nameEn": "Starbucks",
+          "kind": "cafe",
+          "cuisine": "coffee shop",
+          "lat": 35.893223,
+          "lng": 139.631147,
+          "distance": 211
+        },
+        {
+          "osm": "node/2892756486",
+          "name": "日高屋",
+          "nameEn": "Hidakaya",
+          "kind": "fast_food",
+          "cuisine": "noodle",
+          "lat": 35.895355,
+          "lng": 139.633553,
+          "distance": 250
+        },
+        {
+          "osm": "node/13027183490",
+          "name": "丸亀製麺",
+          "nameEn": "Marugame Seimen",
+          "kind": "fast_food",
+          "cuisine": "noodle",
+          "lat": 35.894463,
+          "lng": 139.633707,
+          "distance": 271
+        },
+        {
+          "osm": "node/2890789852",
+          "name": "クア・アイナ",
+          "nameEn": "Kua 'Aina",
+          "kind": "fast_food",
+          "cuisine": "burger",
+          "lat": 35.894886,
+          "lng": 139.635533,
+          "distance": 427
+        },
+        {
+          "osm": "node/4706532435",
+          "name": "ジョナサン",
+          "nameEn": "Jonathan's",
+          "kind": "restaurant",
+          "cuisine": "italian, japanese",
+          "lat": 35.891288,
+          "lng": 139.628775,
+          "distance": 461
+        },
+        {
+          "osm": "node/8236734617",
+          "name": "サイゼリヤ",
+          "nameEn": "Saizeriya",
+          "kind": "restaurant",
+          "cuisine": "italian",
+          "lat": 35.890138,
+          "lng": 139.628212,
+          "distance": 599
+        },
+        {
+          "osm": "node/6610528398",
+          "name": "ドミノ・ピザ",
+          "nameEn": "Domino's Pizza",
+          "kind": "fast_food",
+          "cuisine": "pizza",
+          "lat": 35.89191,
+          "lng": 139.624892,
+          "distance": 640
+        },
+        {
+          "osm": "node/1888001797",
+          "name": "ロイヤルホスト",
+          "nameEn": "Royal Host",
+          "kind": "restaurant",
+          "cuisine": "japanese, italian",
+          "lat": 35.888696,
+          "lng": 139.63743,
+          "distance": 929
+        }
+      ],
+      "hotels": [
+        {
+          "osm": "node/4921436967",
+          "name": "ホテルメトロポリタンさいたま新都心",
+          "nameEn": "Hotel Metropolitan Saitama-Shintoshin",
+          "kind": "hotel",
+          "lat": 35.893861,
+          "lng": 139.632299,
+          "distance": 193
+        },
+        {
+          "osm": "node/2890569707",
+          "name": "東横インさいたま新都心",
+          "kind": "hotel",
+          "lat": 35.896451,
+          "lng": 139.632177,
+          "distance": 195
+        },
+        {
+          "osm": "node/13952710326",
+          "name": "アパホテルさいたま新都心駅西",
+          "nameEn": "APA Hotel",
+          "kind": "hotel",
+          "lat": 35.892709,
+          "lng": 139.62985,
+          "distance": 279
+        },
+        {
+          "osm": "way/284561645",
+          "name": "アパホテルさいたま新都心駅北",
+          "nameEn": "APA Hotel",
+          "kind": "hotel",
+          "lat": 35.899008,
+          "lng": 139.630045,
+          "distance": 440
+        },
+        {
+          "osm": "node/1420196837",
+          "name": "ザ・マークグランドホテル",
+          "kind": "hotel",
+          "lat": 35.889439,
+          "lng": 139.635164,
+          "distance": 742
+        }
+      ]
     }
   }
 }

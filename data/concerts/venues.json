@@ -1915,5 +1915,71 @@
         "lng": 106.8580394
       }
     }
+  },
+  {
+    "id": "sapporo-dome",
+    "name": "Daiwa House Premist Dome (Sapporo Dome)",
+    "city": "Sapporo",
+    "country": "Japan",
+    "countryCode": "JP",
+    "lat": 43.0158,
+    "lng": 141.4125,
+    "timezone": "Asia/Tokyo",
+    "externalIds": {
+      "agoda": {
+        "city": "3435"
+      },
+      "tripcom": {
+        "cityId": 641,
+        "landmarkId": 6731269,
+        "name": "Daiwa House Premist Dome",
+        "lat": 43.0151351,
+        "lng": 141.4097379
+      }
+    }
+  },
+  {
+    "id": "japan-national-stadium",
+    "name": "MUFG Stadium (Japan National Stadium)",
+    "city": "Tokyo",
+    "country": "Japan",
+    "countryCode": "JP",
+    "lat": 35.6779,
+    "lng": 139.7135,
+    "timezone": "Asia/Tokyo",
+    "externalIds": {
+      "agoda": {
+        "poi": "2006813"
+      },
+      "tripcom": {
+        "cityId": 228,
+        "landmarkId": 6780466,
+        "name": "Japan National Stadium",
+        "lat": 35.6778241,
+        "lng": 139.7145409
+      }
+    }
+  },
+  {
+    "id": "gmo-arena-saitama",
+    "name": "GMO Arena Saitama (Saitama Super Arena)",
+    "city": "Saitama",
+    "country": "Japan",
+    "countryCode": "JP",
+    "lat": 35.8951,
+    "lng": 139.6308,
+    "timezone": "Asia/Tokyo",
+    "externalIds": {
+      "agoda": {
+        "city": "18827"
+      },
+      "tripcom": {
+        "cityId": 20749,
+        "landmarkId": 15239099,
+        "name": "GMO Arena Saitama",
+        "lat": 35.895081,
+        "lng": 139.6307319
+      }
+    }
   }
 ]

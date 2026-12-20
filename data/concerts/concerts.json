@@ -3552,6 +3552,46 @@
     "lastSeenAt": "2026-12-13"
   },
   {
+    "id": "bts-sapporo-dome-2027-03-27",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-03-27",
+    "time": "17:00",
+    "venueId": "sapporo-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
+    "id": "bts-sapporo-dome-2027-03-28",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-03-28",
+    "time": "16:00",
+    "venueId": "sapporo-dome",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
     "id": "ateez-the-o2-2027-03-31",
     "artistId": "ateez",
     "tour": "ZERO TO ALL World Tour",
@@ -3755,6 +3795,26 @@
     "lastSeenAt": "2026-11-29"
   },
   {
+    "id": "bts-japan-national-stadium-2027-04-08",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-04-08",
+    "time": "18:00",
+    "venueId": "japan-national-stadium",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
     "id": "ateez-tauron-arena-krakow-2027-04-10",
     "artistId": "ateez",
     "tour": "ZERO TO ALL World Tour",
@@ -3773,6 +3833,46 @@
     "verification": "verified",
     "updatedAt": "2026-11-29",
     "lastSeenAt": "2026-11-29"
+  },
+  {
+    "id": "bts-japan-national-stadium-2027-04-10",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-04-10",
+    "time": "18:00",
+    "venueId": "japan-national-stadium",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
+    "id": "bts-japan-national-stadium-2027-04-11",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-04-11",
+    "time": "18:00",
+    "venueId": "japan-national-stadium",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
   },
   {
     "id": "ateez-ziggo-dome-2027-04-12",
@@ -3847,6 +3947,46 @@
     "lastSeenAt": "2026-11-29"
   },
   {
+    "id": "babymonster-gmo-arena-saitama-2027-04-24",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-04-24",
+    "time": "18:00",
+    "venueId": "gmo-arena-saitama",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.sonymusic.co.jp/artist/BABYMONSTER/info/589083",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
+    "id": "bts-japan-national-stadium-2027-04-24",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-04-24",
+    "time": "18:00",
+    "venueId": "japan-national-stadium",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
     "id": "stray-kids-nissan-stadium-2027-04-24",
     "artistId": "stray-kids",
     "tour": "RUN IT World Tour",
@@ -3867,6 +4007,46 @@
     "lastSeenAt": "2026-11-15"
   },
   {
+    "id": "babymonster-gmo-arena-saitama-2027-04-25",
+    "artistId": "babymonster",
+    "tour": "CHOOM World Tour",
+    "date": "2027-04-25",
+    "time": "18:00",
+    "venueId": "gmo-arena-saitama",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://www.sonymusic.co.jp/artist/BABYMONSTER/info/589083",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
+    "id": "bts-japan-national-stadium-2027-04-25",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-04-25",
+    "time": "18:00",
+    "venueId": "japan-national-stadium",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
     "id": "stray-kids-nissan-stadium-2027-04-25",
     "artistId": "stray-kids",
     "tour": "RUN IT World Tour",
@@ -3885,6 +4065,46 @@
     "verification": "verified",
     "updatedAt": "2026-11-15",
     "lastSeenAt": "2026-11-15"
+  },
+  {
+    "id": "bts-japan-national-stadium-2027-04-27",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-04-27",
+    "time": "18:00",
+    "venueId": "japan-national-stadium",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
+  },
+  {
+    "id": "bts-japan-national-stadium-2027-04-28",
+    "artistId": "bts",
+    "tour": "ARIRANG World Tour",
+    "date": "2027-04-28",
+    "time": "16:00",
+    "venueId": "japan-national-stadium",
+    "status": "announced",
+    "ticketLinks": [],
+    "sourceRefs": [
+      {
+        "source": "official",
+        "url": "https://weverse.io/bts/notice/41770?hl=en",
+        "fetchedAt": "2026-12-20"
+      }
+    ],
+    "verification": "verified",
+    "updatedAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20"
   },
   {
     "id": "stray-kids-yanmar-stadium-nagai-2027-05-04",

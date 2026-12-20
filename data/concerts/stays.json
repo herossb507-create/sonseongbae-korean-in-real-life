@@ -2496,6 +2496,88 @@
     "beach-city-international-stadium": {
       "fetchedAt": "2026-12-13",
       "hotels": []
+    },
+    "sapporo-dome": {
+      "fetchedAt": "2026-12-20",
+      "hotels": []
+    },
+    "japan-national-stadium": {
+      "fetchedAt": "2026-12-20",
+      "hotels": [
+        {
+          "name": "Mitsui Garden Hotel Jingugaien Tokyo Premier",
+          "lat": 35.680031,
+          "lng": 139.715705,
+          "distance": 310,
+          "agodaId": "7028111",
+          "tripId": "35541585"
+        },
+        {
+          "name": "Nihon Seinenkan Hotel",
+          "localName": "日本青年館ホテル",
+          "lat": 35.674,
+          "lng": 139.7155,
+          "distance": 470,
+          "agodaId": "94077542",
+          "tripId": "8592221"
+        },
+        {
+          "name": "THE AOYAMA GRAND HOTEL",
+          "localName": "The Aoyama Grand Hotel",
+          "lat": 35.669431,
+          "lng": 139.715818,
+          "distance": 965,
+          "agodaId": "15903522",
+          "tripId": "58272332"
+        }
+      ]
+    },
+    "gmo-arena-saitama": {
+      "fetchedAt": "2026-12-20",
+      "hotels": [
+        {
+          "name": "Hotel Metropolitan Saitama-Shintoshin",
+          "localName": "ホテルメトロポリタンさいたま新都心",
+          "lat": 35.893861,
+          "lng": 139.632299,
+          "distance": 193,
+          "agodaId": "8638143",
+          "tripId": "17452757"
+        },
+        {
+          "name": "東横INNさいたま新都心",
+          "localName": "東横インさいたま新都心",
+          "lat": 35.896451,
+          "lng": 139.632177,
+          "distance": 195,
+          "tripId": "704779"
+        },
+        {
+          "name": "APA Hotel Saitama Shintoshin Ekinishi",
+          "localName": "アパホテルさいたま新都心駅西",
+          "lat": 35.892709,
+          "lng": 139.62985,
+          "distance": 279,
+          "agodaId": "85404346",
+          "tripId": "133759768"
+        },
+        {
+          "name": "APA Hotel",
+          "localName": "アパホテルさいたま新都心駅北",
+          "lat": 35.899008,
+          "lng": 139.630045,
+          "distance": 440,
+          "tripId": "21145034"
+        },
+        {
+          "name": "ザ マーク グランド ホテル",
+          "localName": "ザ・マークグランドホテル",
+          "lat": 35.889439,
+          "lng": 139.635164,
+          "distance": 742,
+          "tripId": "1677831"
+        }
+      ]
     }
   }
 }
